@@ -1,0 +1,51 @@
+/*
+ * QuranicBeliefs CMS design tokens.
+ * Consistent with the static site (warm paper, classical serif).
+ *
+ * Note: Google Fonts @import MUST come before @import "tailwindcss"
+ * so Tailwind's injected rules don't push it out of valid position.
+ */
+@import url("https://fonts.googleapis.com/css2?family=Noto+Nastaliq+Urdu:wght@400;500;600;700&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700&family=Inter:wght@400;500;600;700&display=swap");
+
+@import "tailwindcss";
+
+@theme {
+  --color-ink: #1a1611;
+  --color-ink-soft: #4a4338;
+  --color-ink-faint: #7d7361;
+  --color-paper: #faf7f0;
+  --color-paper-warm: #f4ede0;
+  --color-accent: #7c4a2d;
+  --color-accent-gold: #b8944a;
+  --color-accent-teal: #2d5a5e;
+  --color-rule: #d9d0bc;
+
+  --font-serif: "Cormorant Garamond", Georgia, "Times New Roman", serif;
+  --font-sans: "Inter", -apple-system, system-ui, sans-serif;
+  --font-urdu: "Noto Nastaliq Urdu", serif;
+}
+
+html, body {
+  height: 100%;
+}
+
+body {
+  font-family: var(--font-sans);
+  color: var(--color-ink);
+  background-color: var(--color-paper);
+  background-image:
+    radial-gradient(circle at 20% 10%, rgba(184, 148, 74, 0.04), transparent 40%),
+    radial-gradient(circle at 80% 90%, rgba(124, 74, 45, 0.04), transparent 40%),
+    linear-gradient(180deg, #faf7f0 0%, #f4ede0 100%);
+  line-height: 1.55;
+  font-size: 15px;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+.urdu {
+  font-family: var(--font-urdu);
+  direction: rtl;
+  text-align: right;
+  line-height: 2.1;
+}
